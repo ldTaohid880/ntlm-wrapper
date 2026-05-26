@@ -1,0 +1,25 @@
+{
+  "name": "@ldtaohid/ntlm-wrapper",
+  "version": "1.0.0",
+  "description": "Node.js TypeScript NTLM Fetch wrapper using NtlmFetcher.exe",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "ts-node examples/test.ts"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ldtaohid/ntlm-wrapper.git"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
